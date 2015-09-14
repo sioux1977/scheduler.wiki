@@ -1,5 +1,3 @@
-# Installation Guide
-
 After project compilation, you can launch build_install.sh. This script will create a directory named scheduler_install. This directory can be tarred and copied into target system.
 
 After untarring it into target system, you can launch the install.sh script. After this, you have to create /etc/scheduler.conf; you can use as an example the file scheduler.conf.example.
